@@ -2,7 +2,7 @@
 Here you will find information about Livestock.
 
 ### Content:
-* Installation
+* [Installation](https://github.com/ocni-dtu/livestock_gh/wiki/Installation)
 * Example Files
 * Rebuild Mesh
 * Run-off Flow
