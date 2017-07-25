@@ -10,7 +10,8 @@ Put in your Bash user name and password.\
 Open Bash and open SSH connection by typing:\
 `sudo service ssh --full-restart`\
 You will most likely be asked for your password. Type it in and press enter.\
-The SSH connection are now ready. DO NOT CLOSE THE BASH WINDOW!
+The SSH connection are now ready.\
+**DO NOT CLOSE THE BASH WINDOW!**
 ### Run The ReMesh Component
 ![](https://github.com/ocni-dtu/livestock_gh/blob/master/wiki/RebuildMesh2.png)
 Choose the desired detail level:\
