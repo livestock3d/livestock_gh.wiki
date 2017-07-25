@@ -112,3 +112,6 @@ curl https://codeload.github.com/ocni-dtu/livestock_gh/tar.gz/master | \tar -xz 
 #### Grasshopper Components
 Download the GH components by cloning the "grasshopper/components" repository and move them to the Grasshopper userObjects folder.
 First time you use Livestock you should run the component "Livestock Update".
+
+### Main page
+Click to go back to main page [here](https://github.com/ocni-dtu/livestock_gh/wiki)
