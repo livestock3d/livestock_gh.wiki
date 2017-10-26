@@ -105,8 +105,7 @@ Open Bash and clone the repositories into the livestock folder with the followin
 cd ~/
 mkdir livestock
 cd livestock/
-curl https://codeload.github.com/ocni-dtu/livestock_gh/tar.gz/master | \tar -xz --strip=2 livestock_gh-master/python/classes
-curl https://codeload.github.com/ocni-dtu/livestock_gh/tar.gz/master | \tar -xz --strip=2 livestock_gh-master/python/templates
+curl https://codeload.github.com/ocni-dtu/livestock_gh/tar.gz/master | \tar -xz --strip=2 livestock_gh-master/python
 ```
 
 #### Grasshopper Components
